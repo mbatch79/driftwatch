@@ -1,0 +1,47 @@
+[
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "BREAKING",
+  "kind": "schema_prop_type_changed",
+  "locator": "/components/schemas/LiveSessionUsage/properties/seconds/type",
+  "detail": "Type changed on LiveSessionUsage.seconds: number -> integer",
+  "symbols": [
+   "LiveSessionUsage"
+  ],
+  "before_commit": "f437d0eccb8ca02f47be33ccc243b849b5bb0b74",
+  "after_commit": "2a24deae6f89f84d0e88ce3c9d96c00304dca0b8",
+  "intro_commit": "fa361566ec236d24fad012d24d8aec352cab0cc0",
+  "intro_date": "2026-11-19T20:19:59Z",
+  "verified": true,
+  "warden_reason": "type re-checked"
+ },
+ {
+  "source_id": "aws-sdk-js",
+  "file": "CHANGELOG.md",
+  "severity": "BREAKING",
+  "kind": "changelog_entry",
+  "locator": "#[3.1171.0](https://github.com/aws/aws-sdk-js-v3/compare/v3.1170.0...v3.1171.0) (2026-11-17)",
+  "detail": "New changelog section '[3.1171.0](https://github.com/aws/aws-sdk-js-v3/compare/v3.1170.0...v3.1171.0) (2026-11-17)': * **client-controltower:** AWS Control Tower now reports source drift when an enabled baseline no longer matches the landing zone's configuration. ([a86aeb8](https://github.com/aws/aws-sdk-js-v3/commit/a86aeb8f53c3720fc7d8b80a78b9e3b3c1e7adf9))",
+  "symbols": [
+   "client-api-gateway",
+   "client-appstream",
+   "client-bedrock-agentcore",
+   "client-bedrock-agentcore-control",
+   "client-billing",
+   "client-config-service",
+   "client-connect",
+   "client-connect-contact-lens",
+   "client-connectcases",
+   "client-controltower",
+   "client-devops-agent",
+   "client-ec2"
+  ],
+  "before_commit": "2b5baaedefad259a64e4aa263034a9ff7474863e",
+  "after_commit": "a13f8d793abd952cf86ec4452d6dd24ae12c7b1b",
+  "intro_commit": "3cc0c0ec0cbaaad72b01b01571d23d3bb3c3bde9",
+  "intro_date": "2026-11-17T19:23:45Z",
+  "verified": true,
+  "warden_reason": "quoted lines re-located in section"
+ }
+]
