@@ -1,6 +1,6 @@
 {
- "aws-sdk-js:CHANGELOG.md": "a13f8d793abd952cf86ec4452d6dd24ae12c7b1b",
- "openai:openapi.json": "2a24deae6f89f84d0e88ce3c9d96c00304dca0b8",
+ "aws-sdk-js:CHANGELOG.md": "3fed5245da8dcd13dbac037107e45d81a78decea",
+ "openai:openapi.json": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
  "shopify-api-js:packages/apps/shopify-api/CHANGELOG.md": "c74ade0a742ca281fd4d1c7a4507502757ec9b71",
  "stripe:openapi/spec3.json": "bcfd59f49dcac84a84d63d304c62793dff6e5916",
  "twilio:spec/json/twilio_api_v2010.json": "6891362428239e2b29339718ffb7bd9fb86ff9cb",
