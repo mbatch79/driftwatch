@@ -2,6 +2,962 @@
  {
   "source_id": "openai",
   "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/DELETE /agents/history_stores/{store_id}",
+  "detail": "Endpoint added: DELETE /agents/history_stores/{store_id}",
+  "symbols": [
+   "/agents/history_stores/{store_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/DELETE /agents/memory_stores/{store_id}/notes/{note_id}",
+  "detail": "Endpoint added: DELETE /agents/memory_stores/{store_id}/notes/{note_id}",
+  "symbols": [
+   "/agents/memory_stores/{store_id}/notes/{note_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/DELETE /organization/health/alert_rules/{alert_rule_id}",
+  "detail": "Endpoint added: DELETE /organization/health/alert_rules/{alert_rule_id}",
+  "symbols": [
+   "/organization/health/alert_rules/{alert_rule_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/DELETE /organization/projects/{project_id}/health/alert_rules/{alert_rule_id}",
+  "detail": "Endpoint added: DELETE /organization/projects/{project_id}/health/alert_rules/{alert_rule_id}",
+  "symbols": [
+   "/organization/projects/{project_id}/health/alert_rules/{alert_rule_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/history_stores",
+  "detail": "Endpoint added: GET /agents/history_stores",
+  "symbols": [
+   "/agents/history_stores"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/history_stores/{store_id}",
+  "detail": "Endpoint added: GET /agents/history_stores/{store_id}",
+  "symbols": [
+   "/agents/history_stores/{store_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/history_stores/{store_id}/sessions",
+  "detail": "Endpoint added: GET /agents/history_stores/{store_id}/sessions",
+  "symbols": [
+   "/agents/history_stores/{store_id}/sessions"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/memory_stores",
+  "detail": "Endpoint added: GET /agents/memory_stores",
+  "symbols": [
+   "/agents/memory_stores"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/memory_stores/{store_id}",
+  "detail": "Endpoint added: GET /agents/memory_stores/{store_id}",
+  "symbols": [
+   "/agents/memory_stores/{store_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/memory_stores/{store_id}/notes",
+  "detail": "Endpoint added: GET /agents/memory_stores/{store_id}/notes",
+  "symbols": [
+   "/agents/memory_stores/{store_id}/notes"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /agents/memory_stores/{store_id}/notes/{note_id}",
+  "detail": "Endpoint added: GET /agents/memory_stores/{store_id}/notes/{note_id}",
+  "symbols": [
+   "/agents/memory_stores/{store_id}/notes/{note_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization",
+  "detail": "Endpoint added: GET /organization",
+  "symbols": [
+   "/organization"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1a1d437d8e09bf03745c089cb5981d1686a18c9e",
+  "intro_date": "2026-12-04T19:26:44Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/api_key_settings",
+  "detail": "Endpoint added: GET /organization/api_key_settings",
+  "symbols": [
+   "/organization/api_key_settings"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1a1d437d8e09bf03745c089cb5981d1686a18c9e",
+  "intro_date": "2026-12-04T19:26:44Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/health/alert_rules",
+  "detail": "Endpoint added: GET /organization/health/alert_rules",
+  "symbols": [
+   "/organization/health/alert_rules"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/health/alert_rules/{alert_rule_id}",
+  "detail": "Endpoint added: GET /organization/health/alert_rules/{alert_rule_id}",
+  "symbols": [
+   "/organization/health/alert_rules/{alert_rule_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/health/alerts/{alert_id}",
+  "detail": "Endpoint added: GET /organization/health/alerts/{alert_id}",
+  "symbols": [
+   "/organization/health/alerts/{alert_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/projects/{project_id}/health/alert_rules",
+  "detail": "Endpoint added: GET /organization/projects/{project_id}/health/alert_rules",
+  "symbols": [
+   "/organization/projects/{project_id}/health/alert_rules"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/projects/{project_id}/health/alert_rules/{alert_rule_id}",
+  "detail": "Endpoint added: GET /organization/projects/{project_id}/health/alert_rules/{alert_rule_id}",
+  "symbols": [
+   "/organization/projects/{project_id}/health/alert_rules/{alert_rule_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/projects/{project_id}/health/alerts/{alert_id}",
+  "detail": "Endpoint added: GET /organization/projects/{project_id}/health/alerts/{alert_id}",
+  "symbols": [
+   "/organization/projects/{project_id}/health/alerts/{alert_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/GET /organization/service_tier_settings",
+  "detail": "Endpoint added: GET /organization/service_tier_settings",
+  "symbols": [
+   "/organization/service_tier_settings"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1a1d437d8e09bf03745c089cb5981d1686a18c9e",
+  "intro_date": "2026-12-04T19:26:44Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /agents/history_stores",
+  "detail": "Endpoint added: POST /agents/history_stores",
+  "symbols": [
+   "/agents/history_stores"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /agents/history_stores/{store_id}",
+  "detail": "Endpoint added: POST /agents/history_stores/{store_id}",
+  "symbols": [
+   "/agents/history_stores/{store_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /agents/memory_stores",
+  "detail": "Endpoint added: POST /agents/memory_stores",
+  "symbols": [
+   "/agents/memory_stores"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /agents/memory_stores/{store_id}",
+  "detail": "Endpoint added: POST /agents/memory_stores/{store_id}",
+  "symbols": [
+   "/agents/memory_stores/{store_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /agents/memory_stores/{store_id}/notes",
+  "detail": "Endpoint added: POST /agents/memory_stores/{store_id}/notes",
+  "symbols": [
+   "/agents/memory_stores/{store_id}/notes"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /agents/memory_stores/{store_id}/notes/{note_id}",
+  "detail": "Endpoint added: POST /agents/memory_stores/{store_id}/notes/{note_id}",
+  "symbols": [
+   "/agents/memory_stores/{store_id}/notes/{note_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "15f98ccabc989163484c69a5bd67b3bd5f7c1d28",
+  "intro_date": "2026-12-04T21:55:10Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization",
+  "detail": "Endpoint added: POST /organization",
+  "symbols": [
+   "/organization"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1a1d437d8e09bf03745c089cb5981d1686a18c9e",
+  "intro_date": "2026-12-04T19:26:44Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization/api_key_settings",
+  "detail": "Endpoint added: POST /organization/api_key_settings",
+  "symbols": [
+   "/organization/api_key_settings"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1a1d437d8e09bf03745c089cb5981d1686a18c9e",
+  "intro_date": "2026-12-04T19:26:44Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization/health/alert_rules",
+  "detail": "Endpoint added: POST /organization/health/alert_rules",
+  "symbols": [
+   "/organization/health/alert_rules"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization/health/alert_rules/{alert_rule_id}",
+  "detail": "Endpoint added: POST /organization/health/alert_rules/{alert_rule_id}",
+  "symbols": [
+   "/organization/health/alert_rules/{alert_rule_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization/projects/{project_id}/health/alert_rules",
+  "detail": "Endpoint added: POST /organization/projects/{project_id}/health/alert_rules",
+  "symbols": [
+   "/organization/projects/{project_id}/health/alert_rules"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization/projects/{project_id}/health/alert_rules/{alert_rule_id}",
+  "detail": "Endpoint added: POST /organization/projects/{project_id}/health/alert_rules/{alert_rule_id}",
+  "symbols": [
+   "/organization/projects/{project_id}/health/alert_rules/{alert_rule_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1485276733d7675993ffcf770c67e6da0f76db7f",
+  "intro_date": "2026-12-01T19:28:05Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "ADDITIVE",
+  "kind": "endpoint_added",
+  "locator": "/paths/POST /organization/service_tier_settings",
+  "detail": "Endpoint added: POST /organization/service_tier_settings",
+  "symbols": [
+   "/organization/service_tier_settings"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "1a1d437d8e09bf03745c089cb5981d1686a18c9e",
+  "intro_date": "2026-12-04T19:26:44Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/DELETE /evals/{eval_id}/deprecated",
+  "detail": "Endpoint marked deprecated: DELETE /evals/{eval_id}",
+  "symbols": [
+   "/evals/{eval_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/DELETE /evals/{eval_id}/runs/{run_id}/deprecated",
+  "detail": "Endpoint marked deprecated: DELETE /evals/{eval_id}/runs/{run_id}",
+  "symbols": [
+   "/evals/{eval_id}/runs/{run_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/GET /evals/deprecated",
+  "detail": "Endpoint marked deprecated: GET /evals",
+  "symbols": [
+   "/evals"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/GET /evals/{eval_id}/deprecated",
+  "detail": "Endpoint marked deprecated: GET /evals/{eval_id}",
+  "symbols": [
+   "/evals/{eval_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/GET /evals/{eval_id}/runs/deprecated",
+  "detail": "Endpoint marked deprecated: GET /evals/{eval_id}/runs",
+  "symbols": [
+   "/evals/{eval_id}/runs"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/GET /evals/{eval_id}/runs/{run_id}/deprecated",
+  "detail": "Endpoint marked deprecated: GET /evals/{eval_id}/runs/{run_id}",
+  "symbols": [
+   "/evals/{eval_id}/runs/{run_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/GET /evals/{eval_id}/runs/{run_id}/output_items/deprecated",
+  "detail": "Endpoint marked deprecated: GET /evals/{eval_id}/runs/{run_id}/output_items",
+  "symbols": [
+   "/evals/{eval_id}/runs/{run_id}/output_items"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/GET /evals/{eval_id}/runs/{run_id}/output_items/{output_item_id}/deprecated",
+  "detail": "Endpoint marked deprecated: GET /evals/{eval_id}/runs/{run_id}/output_items/{output_item_id}",
+  "symbols": [
+   "/evals/{eval_id}/runs/{run_id}/output_items/{output_item_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "BREAKING",
+  "kind": "response_ref_changed",
+  "locator": "/paths/GET /organization/costs/responses/schema",
+  "detail": "Success response schema changed on GET /organization/costs: UsageResponse -> PublicOrganizationCostsResource",
+  "symbols": [
+   "/organization/costs",
+   "UsageResponse",
+   "PublicOrganizationCostsResource"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "82697435686bf052b80a47bffb73de653840bac2",
+  "intro_date": "2026-12-02T18:24:49Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/POST /evals/deprecated",
+  "detail": "Endpoint marked deprecated: POST /evals",
+  "symbols": [
+   "/evals"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/POST /evals/{eval_id}/deprecated",
+  "detail": "Endpoint marked deprecated: POST /evals/{eval_id}",
+  "symbols": [
+   "/evals/{eval_id}"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/POST /evals/{eval_id}/runs/deprecated",
+  "detail": "Endpoint marked deprecated: POST /evals/{eval_id}/runs",
+  "symbols": [
+   "/evals/{eval_id}/runs"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "endpoint_deprecated",
+  "locator": "/paths/POST /evals/{eval_id}/runs/{run_id}/cancel/deprecated",
+  "detail": "Endpoint marked deprecated: POST /evals/{eval_id}/runs/{run_id}/cancel",
+  "symbols": [
+   "/evals/{eval_id}/runs/{run_id}/cancel"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "BREAKING",
+  "kind": "response_ref_changed",
+  "locator": "/paths/POST /organization/external_storage/responses/schema",
+  "detail": "Success response schema changed on POST /organization/external_storage: ExternalStorageResponse -> ExternalStorageCreateResource",
+  "symbols": [
+   "/organization/external_storage",
+   "ExternalStorageResponse",
+   "ExternalStorageCreateResource"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "11c1e5d921f658e4f2b31e769b01cf043df9cf57",
+  "intro_date": "2026-12-03T23:01:35Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "BREAKING",
+  "kind": "schema_removed",
+  "locator": "/components/schemas/provider",
+  "detail": "Schema removed: provider",
+  "symbols": [
+   "provider"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "11c1e5d921f658e4f2b31e769b01cf043df9cf57",
+  "intro_date": "2026-12-03T23:01:35Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/BetaResponseProperties/properties/prompt/deprecated",
+  "detail": "Property deprecated on BetaResponseProperties: prompt",
+  "symbols": [
+   "BetaResponseProperties"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/RealtimeBetaResponseCreateParams/properties/prompt/deprecated",
+  "detail": "Property deprecated on RealtimeBetaResponseCreateParams: prompt",
+  "symbols": [
+   "RealtimeBetaResponseCreateParams"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/RealtimeResponseCreateParams/properties/prompt/deprecated",
+  "detail": "Property deprecated on RealtimeResponseCreateParams: prompt",
+  "symbols": [
+   "RealtimeResponseCreateParams"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/RealtimeSession/properties/prompt/deprecated",
+  "detail": "Property deprecated on RealtimeSession: prompt",
+  "symbols": [
+   "RealtimeSession"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/RealtimeSessionCreateRequest/properties/prompt/deprecated",
+  "detail": "Property deprecated on RealtimeSessionCreateRequest: prompt",
+  "symbols": [
+   "RealtimeSessionCreateRequest"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/RealtimeSessionCreateRequestGA/properties/prompt/deprecated",
+  "detail": "Property deprecated on RealtimeSessionCreateRequestGA: prompt",
+  "symbols": [
+   "RealtimeSessionCreateRequestGA"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/RealtimeSessionCreateResponseGA/properties/prompt/deprecated",
+  "detail": "Property deprecated on RealtimeSessionCreateResponseGA: prompt",
+  "symbols": [
+   "RealtimeSessionCreateResponseGA"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
+  "severity": "DEPRECATION",
+  "kind": "schema_prop_deprecated",
+  "locator": "/components/schemas/ResponseProperties/properties/prompt/deprecated",
+  "detail": "Property deprecated on ResponseProperties: prompt",
+  "symbols": [
+   "ResponseProperties"
+  ],
+  "before_commit": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
+  "after_commit": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+  "intro_commit": "952409d59af9b1e5b3e6883aca686a6029bc9db2",
+  "intro_date": "2026-11-30T19:54:29Z",
+  "verified": true,
+  "cycle": 12
+ },
+ {
+  "source_id": "openai",
+  "file": "openapi.json",
   "severity": "BREAKING",
   "kind": "schema_prop_type_changed",
   "locator": "/components/schemas/LiveSessionUsage/properties/seconds/type",
@@ -4806,90 +5762,5 @@
   "intro_date": "2026-08-27T16:12:26+00:00",
   "verified": true,
   "cycle": 5
- },
- {
-  "source_id": "openai",
-  "file": "openapi.json",
-  "severity": "BREAKING",
-  "kind": "schema_removed",
-  "locator": "/components/schemas/SessionSpendControlParam",
-  "detail": "Schema removed: SessionSpendControlParam",
-  "symbols": [
-   "SessionSpendControlParam"
-  ],
-  "before_commit": "5bdf71b6a5085282b80d6810438c2a0a38037378",
-  "after_commit": "d156763a484eb247e116e0ea345e16344b0049ba",
-  "verified": true,
-  "cycle": 3,
-  "intro_commit": "6ca9cb2b2dd5fbe766c32f3ab898e2e479c29840",
-  "intro_date": "2026-10-16T19:10:05+00:00"
- },
- {
-  "source_id": "openai",
-  "file": "openapi.json",
-  "severity": "BREAKING",
-  "kind": "schema_removed",
-  "locator": "/components/schemas/SessionSpendControlResource",
-  "detail": "Schema removed: SessionSpendControlResource",
-  "symbols": [
-   "SessionSpendControlResource"
-  ],
-  "before_commit": "5bdf71b6a5085282b80d6810438c2a0a38037378",
-  "after_commit": "d156763a484eb247e116e0ea345e16344b0049ba",
-  "verified": true,
-  "cycle": 3,
-  "intro_commit": "6ca9cb2b2dd5fbe766c32f3ab898e2e479c29840",
-  "intro_date": "2026-10-16T19:10:05+00:00"
- },
- {
-  "source_id": "openai",
-  "file": "openapi.json",
-  "severity": "BREAKING",
-  "kind": "schema_prop_removed",
-  "locator": "/components/schemas/CreateAgentSessionParams/properties/spend_control",
-  "detail": "Property removed from CreateAgentSessionParams: spend_control",
-  "symbols": [
-   "CreateAgentSessionParams"
-  ],
-  "before_commit": "5bdf71b6a5085282b80d6810438c2a0a38037378",
-  "after_commit": "d156763a484eb247e116e0ea345e16344b0049ba",
-  "verified": true,
-  "cycle": 3,
-  "intro_commit": "6ca9cb2b2dd5fbe766c32f3ab898e2e479c29840",
-  "intro_date": "2026-10-16T19:10:05+00:00"
- },
- {
-  "source_id": "openai",
-  "file": "openapi.json",
-  "severity": "BREAKING",
-  "kind": "schema_prop_removed",
-  "locator": "/components/schemas/SessionResource/properties/spend_control",
-  "detail": "Property removed from SessionResource: spend_control",
-  "symbols": [
-   "SessionResource"
-  ],
-  "before_commit": "5bdf71b6a5085282b80d6810438c2a0a38037378",
-  "after_commit": "d156763a484eb247e116e0ea345e16344b0049ba",
-  "verified": true,
-  "cycle": 3,
-  "intro_commit": "6ca9cb2b2dd5fbe766c32f3ab898e2e479c29840",
-  "intro_date": "2026-10-16T19:10:05+00:00"
- },
- {
-  "source_id": "openai",
-  "file": "openapi.json",
-  "severity": "BREAKING",
-  "kind": "schema_prop_removed",
-  "locator": "/components/schemas/UpdateAgentSessionParams/properties/spend_control",
-  "detail": "Property removed from UpdateAgentSessionParams: spend_control",
-  "symbols": [
-   "UpdateAgentSessionParams"
-  ],
-  "before_commit": "5bdf71b6a5085282b80d6810438c2a0a38037378",
-  "after_commit": "d156763a484eb247e116e0ea345e16344b0049ba",
-  "verified": true,
-  "cycle": 3,
-  "intro_commit": "6ca9cb2b2dd5fbe766c32f3ab898e2e479c29840",
-  "intro_date": "2026-10-16T19:10:05+00:00"
  }
 ]

@@ -1,8 +1,8 @@
 {
- "aws-sdk-js:CHANGELOG.md": "3fed5245da8dcd13dbac037107e45d81a78decea",
- "openai:openapi.json": "4f17927eb7dc9208b17cfeacf0a125a649850ebc",
- "shopify-api-js:packages/apps/shopify-api/CHANGELOG.md": "c74ade0a742ca281fd4d1c7a4507502757ec9b71",
+ "aws-sdk-js:CHANGELOG.md": "5552519426067d5442ee21774cabb44679a9b947",
+ "openai:openapi.json": "d7c0e715ec6c6a06f9eb8d20cc3d5a0949a7096a",
+ "shopify-api-js:packages/apps/shopify-api/CHANGELOG.md": "155055482e65a17aaaef5db5f21e455c7461bc59",
  "stripe:openapi/spec3.json": "bcfd59f49dcac84a84d63d304c62793dff6e5916",
- "twilio:spec/json/twilio_api_v2010.json": "6891362428239e2b29339718ffb7bd9fb86ff9cb",
- "twilio:spec/json/twilio_messaging_v1.json": "6891362428239e2b29339718ffb7bd9fb86ff9cb"
+ "twilio:spec/json/twilio_api_v2010.json": "67eef840d6932e4cb5f6f43db59cda2bbfcd82bf",
+ "twilio:spec/json/twilio_messaging_v1.json": "67eef840d6932e4cb5f6f43db59cda2bbfcd82bf"
 }
